@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.gradio/
+.env
+.env.*
+!.env.example
+*.ipynb
+*.jsonl
+*.csv
+*.gguf
+*.safetensors
+*.pt
+*.bin
+*.wav
+*.mp3
+*.m4a
+*.webm
+*.flac
+*.ogg
+data/
+audio/
+models/
+
+# Keep top-level dataset exports out as well.
+dialogs.json
+structured_reports*.json

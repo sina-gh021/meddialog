@@ -1,0 +1,5 @@
+gradio==6.34.0
+numpy==2.2.6
+openai-whisper==20250625
+pydantic==2.12.5
+requests==2.34.2
